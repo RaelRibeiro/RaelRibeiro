@@ -32,7 +32,7 @@ I build APIs, web applications, and integrations. My projects explore how to pro
 
 A storefront with a searchable catalog and a checkout tested for concurrent orders and safe retries.
 
-<a href="https://github.com/RaelRibeiro/rota-clara-market"><img src="https://raw.githubusercontent.com/RaelRibeiro/rota-clara-market/main/docs/storefront.webp" width="560" alt="Rota Clara storefront with camping equipment and an outdoor campsite"></a>
+<a href="https://github.com/RaelRibeiro/rota-clara-market"><img src="https://raw.githubusercontent.com/RaelRibeiro/rota-clara-market/main/docs/storefront.webp" width="560" alt="Rota Clara English storefront homepage"></a>
 
 ### [AI Evaluation Desk](https://github.com/RaelRibeiro/ai-evaluation-desk)
 
@@ -40,11 +40,15 @@ A storefront with a searchable catalog and a checkout tested for concurrent orde
 
 A review tool that records scores, source evidence, and actionable feedback. The [inventory case study](https://github.com/RaelRibeiro/ai-evaluation-desk/tree/main/case-studies/inventory) shows how a Python reference detects wrong calculations in synthetic drafts and exports findings to Excel, Word, and PowerPoint.
 
+<a href="https://github.com/RaelRibeiro/ai-evaluation-desk"><img src="https://raw.githubusercontent.com/RaelRibeiro/ai-evaluation-desk/main/docs/preview.webp" width="560" alt="AI Evaluation Desk CLI showing a sample review summary"></a>
+
 ### [Event Ledger](https://github.com/RaelRibeiro/event-ledger)
 
 **Rust · Axum · Tokio · SQLite**
 
 An event ingestion API that commits the event and outbox row in one transaction. The [retry race lab](https://github.com/RaelRibeiro/event-ledger/tree/main/labs/outbox-race) reproduces a concurrency failure and verifies the fix.
+
+<a href="https://github.com/RaelRibeiro/event-ledger"><img src="https://raw.githubusercontent.com/RaelRibeiro/event-ledger/main/docs/preview.webp" width="560" alt="Event Ledger CI output verifying retries and outbox rollback"></a>
 
 ### [Entrevista+](https://github.com/RaelRibeiro/EntrevistaMais)
 
@@ -52,11 +56,19 @@ An event ingestion API that commits the event and outbox row in one transaction.
 
 Interview scheduling for organizational psychologists, with a web app, a native Android app, and real-time data.
 
+<a href="https://github.com/RaelRibeiro/EntrevistaMais"><img src="https://raw.githubusercontent.com/RaelRibeiro/EntrevistaMais/master/docs/homepage.webp" width="560" alt="EntrevistaMais English homepage and candidate queue"></a>
+
 ## More backend and integration work
 
 - [Stock Reconciliation](https://github.com/RaelRibeiro/stock-reconciliation) compares ERP stock with warehouse counts in Laravel and tests the same workflow on SQLite and MySQL.
+
+  <a href="https://github.com/RaelRibeiro/stock-reconciliation"><img src="https://raw.githubusercontent.com/RaelRibeiro/stock-reconciliation/main/docs/preview.webp" width="560" alt="Stock Reconciliation Artisan output comparing warehouse counts"></a>
 - [Order Intake Relay](https://github.com/RaelRibeiro/order-intake-relay) imports ERP orders via CSV, exposes REST and GraphQL, and uses Redis for rate limiting. The AWS adapters are tested with local fixtures.
+
+  <a href="https://github.com/RaelRibeiro/order-intake-relay"><img src="https://raw.githubusercontent.com/RaelRibeiro/order-intake-relay/main/docs/preview.webp" width="560" alt="Order Intake Relay OpenAPI explorer"></a>
 - [Carrier Quote Bridge](https://github.com/RaelRibeiro/carrier-quote-bridge) translates REST shipping requests into SOAP calls and validates upstream XML responses in ASP.NET Core.
+
+  <a href="https://github.com/RaelRibeiro/carrier-quote-bridge"><img src="https://raw.githubusercontent.com/RaelRibeiro/carrier-quote-bridge/main/docs/preview.webp" width="560" alt="Carrier Quote Bridge demo quote request and response"></a>
 
 ## Education and languages
 
