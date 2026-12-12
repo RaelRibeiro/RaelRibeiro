@@ -77,6 +77,19 @@ An application and web platform developed to support the management of interview
 - Web deployment with Vercel.
 - Progressive Web App support.
 
+
+### AI Evaluation Desk
+
+A reproducible inventory evaluation with a tested Python reference, traceable feedback, and example Excel, Word, and PowerPoint reports. [Inventory case study](https://github.com/RaelRibeiro/ai-evaluation-desk/tree/main/case-studies/inventory)
+
+### Event Ledger
+
+Rust and SQLite event intake with tests for duplicate requests, the outbox transaction, and rollback. [Outbox retry race lab](https://github.com/RaelRibeiro/event-ledger/tree/main/labs/outbox-race)
+
+### Rota Clara
+
+Angular and Spring Boot storefront with PostgreSQL, a searchable catalog, and transactional checkout. [Rota Clara repository](https://github.com/RaelRibeiro/rota-clara-market)
+
 ---
 
 ## Areas of Interest
