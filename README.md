@@ -1,132 +1,38 @@
-# Hi, I'm Rael Ribeiro 👋
+# Rael Ribeiro
 
-### Software Developer | Backend & Full Stack Development
+**Backend & Full-Stack Developer** · Brazil · Open to remote roles and international collaboration
 
-I'm a Software Developer with over 6 years of hands-on experience building software solutions, backend systems, APIs, and web applications.
+I build APIs, web applications, and integrations for workflows such as checkout, interview scheduling, and data review. My recent portfolio work covers how systems behave when a request is retried, two orders compete for the same stock, or a report contains a plausible but incorrect result.
 
-My experience includes working with different programming languages, databases, frameworks, and development tools, with a strong interest in backend engineering, software architecture, system integration, and scalable applications.
+[LinkedIn](https://www.linkedin.com/in/filipe-rael) · [Selected projects](#selected-projects) · [Technical stack](#technical-stack)
 
-Currently pursuing a Bachelor's degree in Software Engineering at Estácio, continuously improving my technical skills and exploring new technologies.
+## Selected projects
 
----
+| Project | What it demonstrates |
+| --- | --- |
+| [Rota Clara](https://github.com/RaelRibeiro/rota-clara-market) | An Angular storefront with a Spring Boot API and PostgreSQL. Integration tests cover checkout, concurrent stock updates, and safe retries. [Storefront preview](https://github.com/RaelRibeiro/rota-clara-market/blob/main/docs/storefront.webp) |
+| [AI Evaluation Desk](https://github.com/RaelRibeiro/ai-evaluation-desk) | A TypeScript and Fastify tool for recording evaluation scores, source evidence, and reviewer feedback. The [inventory case study](https://github.com/RaelRibeiro/ai-evaluation-desk/tree/main/case-studies/inventory) includes a tested Python reference, synthetic drafts, and Excel, Word, and PowerPoint reports. |
+| [Event Ledger](https://github.com/RaelRibeiro/event-ledger) | A Rust and SQLite ingestion service that writes each event and its outbox record in one transaction. The [retry race lab](https://github.com/RaelRibeiro/event-ledger/tree/main/labs/outbox-race) reproduces a concurrency failure and verifies the fix. |
+| [Entrevista+](https://github.com/RaelRibeiro/EntrevistaMais) | Interview scheduling for organizational psychologists, with a Next.js web app, a native Kotlin Android app, and Firebase for authentication and real-time data. |
 
-## About Me
+## Technical stack
 
-- 💻 Software Developer since 2020.
-- 🎓 Software Engineering student at Estácio.
-- ⚙️ Interested in Backend Engineering, Full Stack Development, and Software Architecture.
-- 🔌 Experience building backend systems, REST APIs, and system integrations.
-- 🗄️ Experience working with relational and non-relational databases.
-- 🚀 Always learning, building projects, and exploring new technologies.
-- 🌎 Open to remote opportunities and international collaboration.
+| Area | Tools used in portfolio projects |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Java, Python, PHP, Rust, C#, Kotlin, SQL |
+| Frontend and mobile | Angular, React, Next.js, HTML, CSS, Jetpack Compose |
+| Backend | Spring Boot, Node.js, Fastify, FastAPI, Laravel, Symfony Console, Axum, Tokio, ASP.NET Core |
+| Data | PostgreSQL, MySQL, SQLite, Redis, Firebase |
+| Integrations and reporting | REST, GraphQL, SOAP, ERP CSV imports, Excel and Word exports |
+| Testing and delivery | Git, GitHub Actions, API contract tests, database integration tests, and reproducible concurrency tests |
 
----
+## More backend and integration work
 
-## Tech Stack
+- [Stock Reconciliation](https://github.com/RaelRibeiro/stock-reconciliation) uses Laravel and Symfony Console to compare ERP stock with warehouse counts. CI runs the same reconciliation checks on SQLite and MySQL.
+- [Order Intake Relay](https://github.com/RaelRibeiro/order-intake-relay) imports orders atomically from CSV, exposes REST and GraphQL, and uses Redis for import rate limiting. Its AWS Lambda, SQS, DynamoDB, and SNS adapters are tested with local fixtures.
+- [Carrier Quote Bridge](https://github.com/RaelRibeiro/carrier-quote-bridge) translates REST shipping requests into SOAP calls in ASP.NET Core, with tests for XML validation and upstream errors.
 
-### Programming Languages
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+## Education and languages
 
-### Backend & Frameworks
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-### Frontend & Mobile
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Tools & Infrastructure
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
----
-
-## Featured Projects
-
-### 📱 Entrevista+
-An application and web platform developed to support the management of interview scheduling for organizational psychologists.
-
-- Android development with Kotlin and Jetpack Compose.
-- Web development with React, Next.js, and TypeScript.
-- Firebase integration and data persistence.
-- Web deployment with Vercel.
-- Progressive Web App support.
-
-
-### AI Evaluation Desk
-
-A reproducible inventory evaluation with a tested Python reference, traceable feedback, and example Excel, Word, and PowerPoint reports. [Inventory case study](https://github.com/RaelRibeiro/ai-evaluation-desk/tree/main/case-studies/inventory)
-
-### Event Ledger
-
-Rust and SQLite event intake with tests for duplicate requests, the outbox transaction, and rollback. [Outbox retry race lab](https://github.com/RaelRibeiro/event-ledger/tree/main/labs/outbox-race)
-
-### Rota Clara
-
-Angular and Spring Boot storefront with PostgreSQL, a searchable catalog, and transactional checkout. [Rota Clara repository](https://github.com/RaelRibeiro/rota-clara-market)
-
----
-
-## Areas of Interest
-
-- Backend Development
-- Full Stack Development
-- REST API Design
-- Database Modeling
-- Software Architecture
-- System Integration
-- Application Security
-- Performance Optimization
-- Cloud Computing
-- Scalable Software Systems
-
----
-
-## Education
-
-**Technical Degree in Information Technology**  
-Estácio | 2023 – 2025
-
-**Bachelor's Degree in Software Engineering**  
-Estácio | 2026 – 2030
-
----
-
-## Languages
-
-- Portuguese — Native
-- English — Intermediate (B2)
-
----
-
-## Let's Connect
-
-I'm always interested in learning, collaborating on interesting projects, and connecting with other developers.
-
-Feel free to explore my repositories and reach out!
-
+- **Software Engineering** · Bachelor’s degree in progress at Estácio
+- **Portuguese** · Native | **English** · B2
