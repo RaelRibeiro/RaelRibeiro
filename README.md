@@ -62,4 +62,4 @@ Interview scheduling for organizational psychologists, with a web app, a native 
 
 Software Engineering bachelor’s degree in progress at Estácio.
 
-**Portuguese** · Native &nbsp;&nbsp; **English** · B2
+**Portuguese** · Native &nbsp;&nbsp; **English** · C1
