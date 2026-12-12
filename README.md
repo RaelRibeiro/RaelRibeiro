@@ -56,7 +56,7 @@ An event ingestion API that commits the event and outbox row in one transaction.
 
 Interview scheduling for organizational psychologists, with a web app, a native Android app, and real-time data.
 
-<a href="https://github.com/RaelRibeiro/EntrevistaMais"><img src="https://raw.githubusercontent.com/RaelRibeiro/EntrevistaMais/master/docs/homepage.webp" width="560" alt="EntrevistaMais English homepage and candidate queue"></a>
+<a href="https://github.com/RaelRibeiro/EntrevistaMais"><img src="https://raw.githubusercontent.com/RaelRibeiro/EntrevistaMais/7c4ca115a990996c1b6a9295d1077acefbefb839/docs/homepage.webp" width="560" alt="EntrevistaMais homepage in Portuguese with the candidate queue"></a>
 
 ## More backend and integration work
 
